@@ -86,7 +86,7 @@
               apple-sdk_26
             ]);
         };
-        cargoArtifacts = craneLib.buildPackage commonArgs;
+        cargoArtifacts = craneLib.buildDepsOnly commonArgs;
       in {
         checks = let
           # Keyed by what the check is rather than what the crate is called, so

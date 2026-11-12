@@ -128,7 +128,7 @@
           // (lib.optionalAttrs pkgs.stdenv.isLinux {
             # BINDGEN_EXTRA_CLANG_ARGS = "-I${pkgs.llvmPackages.libclang.lib}/lib/clang/18/include";
           });
-        cargoArtifacts = craneLib.buildPackage commonArgs;
+        cargoArtifacts = craneLib.buildDepsOnly commonArgs;
       in {
         checks =
           {
