@@ -11,10 +11,10 @@ thiserror = "2.0"
 tracing = "0.1"
 
 [build-dependencies]
-bindgen = { version = "0.72.1", optional = true }
-cc = "1.2.12"
+bindgen = { version = "0.73.2", optional = true }
+cc = "1.13.0"
 error-stack = "0.8"
-ignore = "0.4.23"
+ignore = "0.4.35"
 tap = "1.0.1"
 thiserror = "2.0"
 
