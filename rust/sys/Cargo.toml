@@ -12,7 +12,7 @@ tracing = "0.1"
 
 [build-dependencies]
 bindgen = { version = "0.73.2", optional = true }
-cc = "1.13.0"
+cc = "1.14.0"
 error-stack = "0.8"
 ignore = "0.4.35"
 tap = "1.0.1"
