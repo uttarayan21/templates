@@ -48,6 +48,10 @@
         path = ./rust/lib;
         description = "A simple rust library template using craneLib and rust-overlay with Github Actions CI";
       };
+      rust.axum = {
+        path = ./rust/axum;
+        description = "An axum HTTP server template using craneLib and rust-overlay";
+      };
       rust.dioxus = {
         path = ./rust/dioxus;
         description = "Dioxus template using craneLib and rust-overlay";
@@ -129,6 +133,7 @@
       rust-bevy = rust templates.rust.bevy;
       rust-sys = rust templates.rust.sys;
       rust-lib = rust templates.rust.lib;
+      rust-axum = rust templates.rust.axum;
       # No .github and no Cargo.toml; the name is hardcoded in its flake.
       rust-dioxus = {
         template = templates.rust.dioxus;

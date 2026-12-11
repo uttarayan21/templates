@@ -46,6 +46,7 @@ nix flake init -t github:uttarayan21/templates#rust.cli
 | `rust-wasm`    | `rust.wasm`         | Rust wasm                                           |
 | `rust-bevy`    | `rust.bevy`         | Bevy                                                |
 | `rust-sys`     | `rust.sys`          | `*-sys` crate with bindgen                          |
+| `rust-axum`    | `rust.axum`         | axum HTTP server                                    |
 | `rust-dioxus`  | `rust.dioxus`       | Dioxus                                              |
 | `frontend`     | `frontend`          | yarn + nodejs devshell                              |
 | `clang`        | `clang`             | clang devshell                                      |
